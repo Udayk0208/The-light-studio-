@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Light Studio | Architectural Lighting Consultancy &amp; Experience Center — Jubilee Hills, Hyderabad</title>
+  <meta name="description" content="The Light Studio in Jubilee Hills, Hyderabad. Architectural lighting consultancy, DIALux evo photometric simulations, anti-glare COB spotlights, custom chandeliers, and live Experience Center.">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Bodoni Moda, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Bodoni Moda"', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#090a0d',
+            graphite: '#121419',
+            surface: '#171a21',
+            hairline: '#252934',
+            brass: '#dfb776',
+            amberWarm: '#f59e0b',
+          },
+          boxShadow: {
+            'glow-brass': '0 0 40px -8px rgba(223, 183, 118, 0.32)',
+            'glow-soft': '0 20px 60px -15px rgba(223, 183, 118, 0.14)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Atmospheric architectural lighting gradients */
+    .hero-ambient {
+      background:
+        radial-gradient(ellipse 65% 45% at 50% 0%, rgba(223, 183, 118, 0.16) 0%, rgba(9, 10, 13, 0) 70%),
+        radial-gradient(circle at 85% 65%, rgba(245, 158, 11, 0.06) 0%, rgba(9, 10, 13, 0) 45%);
+    }
+
+    .architectural-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Dark-styled Google Maps iframe filter */
+    .dark-map-iframe {
+      filter: grayscale(100%) invert(92%) contrast(90%) brightness(88%) sepia(14%) hue-rotate(10deg);
+    }
+
+    /* Custom sleek range slider */
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #dfb776;
+      border: 2px solid #090a0d;
+      box-shadow: 0 0 12px rgba(223, 183, 118, 0.7);
+      cursor: pointer;
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 9999px;
+      background: #dfb776;
+      border: 2px solid #090a0d;
+      box-shadow: 0 0 12px rgba(223, 183, 118, 0.7);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-slate-300 font-sans antialiased selection:bg-brass/25 selection:text-brass overflow-x-hidden min-h-screen">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY GLASSMORPHISM NAVIGATION                                       -->
+  <!-- ===================================================================== -->
+  <header id="mainHeader" class="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-obsidian/85 border-b border-hairline/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Framed Brand Logo (Exact match to uploaded insignia) -->
+      <a href="#" class="group flex items-center gap-3.5" aria-label="The Light Studio Home">
+        <div class="w-12 h-12 p-1.5 rounded-lg bg-graphite border border-hairline group-hover:border-brass/70 transition-all flex items-center justify-center shadow-sm">
+          <svg viewBox="0 0 100 100" class="w-full h-full text-white fill-current group-hover:text-brass transition-colors" aria-hidden="true">
+            <rect x="4" y="8" width="92" height="4" rx="0.5" />
+            <g transform="translate(15, 50) rotate(-90)">
+              <text x="0" y="0" font-family="'Bodoni Moda', serif" font-weight="700" font-size="14" letter-spacing="2" text-anchor="middle">THE</text>
+            </g>
+            <text x="23" y="46" font-family="'Bodoni Moda', serif" font-weight="700" font-size="27" letter-spacing="1.5">LIGHT</text>
+            <text x="6" y="80" font-family="'Bodoni Moda', serif" font-weight="700" font-size="26" letter-spacing="1.5">STUDIO</text>
+            <rect x="4" y="88" width="92" height="4" rx="0.5" />
+          </svg>
+        </div>
+        <div class="hidden sm:block">
+          <div class="text-sm font-serif font-bold tracking-[0.22em] uppercase text-white group-hover:text-brass transition-colors">
+            The Light Studio
+          </div>
+          <div class="text-[10px] font-mono tracking-[0.22em] text-slate-400 uppercase mt-0.5">
+            Jubilee Hills &bull; Hyderabad
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center space-x-7 text-[11px] font-semibold tracking-[0.16em] uppercase">
+        <a href="#philosophy" class="text-slate-300 hover:text-brass transition-colors">Philosophy</a>
+        <a href="#experience-center" class="text-slate-300 hover:text-brass transition-colors">Experience Center</a>
+        <a href="#optical-lab" class="text-slate-300 hover:text-brass transition-colors flex items-center gap-1.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-brass animate-pulse"></span>
+          Optical Lab
+        </a>
+        <a href="#portfolio" class="text-slate-300 hover:text-brass transition-colors">Portfolio</a>
+        <a href="#reviews" class="text-slate-300 hover:text-brass transition-colors">Reviews</a>
+        <a href="#visit-us" class="text-slate-300 hover:text-brass transition-colors">Visit Us</a>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="tel:+919030065650" class="text-xs font-mono text-slate-400 hover:text-white transition-colors px-2 py-1">
+          +91 90300 65650
+        </a>
+        <a href="#visit-us" class="px-5 py-2.5 rounded-full text-[11px] font-bold tracking-[0.14em] uppercase bg-gradient-to-r from-brass to-amberWarm text-obsidian hover:shadow-glow-brass transition-all">
+          Book Studio Visit
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-lg border border-hairline bg-graphite text-slate-200 hover:text-brass transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-graphite/95 backdrop-blur-xl border-b border-hairline px-6 py-6 space-y-4">
+      <a href="#philosophy" class="mobile-link block text-xs font-semibold uppercase tracking-widest text-slate-300 hover:text-brass py-1">Philosophy</a>
+      <a href="#experience-center" class="mobile-link block text-xs font-semibold uppercase tracking-widest text-slate-300 hover:text-brass py-1">Experience Center</a>
+      <a href="#optical-lab" class="mobile-link block text-xs font-semibold uppercase tracking-widest text-brass py-1">Optical Beam &amp; Lux Lab</a>
+      <a href="#portfolio" class="mobile-link block text-xs font-semibold uppercase tracking-widest text-slate-300 hover:text-brass py-1">Portfolio</a>
+      <a href="#reviews" class="mobile-link block text-xs font-semibold uppercase tracking-widest text-slate-300 hover:text-brass py-1">Client Reviews</a>
+      <a href="#visit-us" class="mobile-link block text-xs font-semibold uppercase tracking-widest text-slate-300 hover:text-brass py-1">Visit Us</a>
+      <div class="pt-3 border-t border-hairline flex flex-col gap-3">
+        <a href="#visit-us" class="mobile-link w-full text-center py-3 rounded-xl bg-gradient-to-r from-brass to-amberWarm text-obsidian font-bold text-xs uppercase tracking-widest">
+          Book Studio Visit
+        </a>
+        <a href="tel:+919030065650" class="w-full text-center py-2.5 rounded-xl border border-hairline text-slate-300 font-mono text-xs">
+          Call +91 90300 65650
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION                                                          -->
+  <!-- ===================================================================== -->
+  <section class="relative pt-32 pb-20 md:pt-44 md:pb-28 hero-ambient architectural-grid border-b border-hairline overflow-hidden">
+    <!-- Subtle warm ceiling downlight halo -->
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[36rem] h-[28rem] bg-brass/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-4xl mx-auto text-center">
+
+        <!-- Live Google Rating Trust Pill -->
+        <a href="#reviews" class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-graphite/90 border border-brass/35 text-xs text-slate-200 hover:border-brass transition-all mb-8 shadow-sm">
+          <span class="flex items-center text-amber-400 font-bold tracking-tight">
+            4.6 ★
+          </span>
+          <span class="w-px h-3.5 bg-hairline"></span>
+          <span class="text-slate-300 font-medium">Rated across <strong class="text-white">142+ Google Reviews</strong></span>
+          <span class="hidden sm:inline text-brass font-mono text-[10px] uppercase tracking-wider">&bull; Jubilee Hills</span>
+        </a>
+
+        <!-- Exact Framed Logo Emblem -->
+        <div class="flex justify-center mb-9">
+          <div class="px-7 py-6 sm:px-9 sm:py-7 rounded-2xl bg-graphite/85 border border-hairline backdrop-blur-md shadow-2xl">
+            <div class="w-52 sm:w-64 text-white">
+              <!-- Top Framing Rule -->
+              <div class="h-[2.5px] w-full bg-white"></div>
+
+              <!-- Middle Typography Lockup -->
+              <div class="flex items-center my-3 sm:my-3.5">
+                <div class="text-[12px] sm:text-[14px] font-serif font-bold uppercase tracking-[0.26em] text-slate-200 select-none pr-3 leading-none" style="writing-mode: vertical-rl; transform: rotate(180deg);">
+                  THE
+                </div>
+                <div class="flex-1 text-left">
+                  <div class="text-[2.25rem] sm:text-[2.75rem] font-serif font-bold tracking-[0.14em] text-white leading-[0.95]">
+                    LIGHT
+                  </div>
+                  <div class="text-[2.25rem] sm:text-[2.75rem] font-serif font-bold tracking-[0.14em] text-white leading-[1.02] mt-1">
+                    STUDIO
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Framing Rule -->
+              <div class="h-[2.5px] w-full bg-white"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtitle -->
+        <p class="text-xs sm:text-sm font-mono uppercase tracking-[0.22em] text-brass mb-4">
+          Architectural Lighting Consultancy &amp; Experience Center &mdash; Jubilee Hills, Hyderabad
+        </p>
+
+        <!-- Main Headline -->
+        <h1 class="text-4xl sm:text-6xl lg:text-[4.25rem] font-serif font-bold text-white tracking-tight leading-[1.1] mb-6">
+          Light the architecture,<br>
+          <span class="italic font-normal bg-gradient-to-r from-brass via-amber-200 to-amberWarm bg-clip-text text-transparent">
+            not just the space.
+          </span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-400 font-light leading-relaxed max-w-2xl mx-auto mb-10">
+          Precision optical engineering, DIALux evo photometric verification, zero-glare COB luminaires (UGR &lt; 16), and bespoke architectural chandeliers — experienced live at our Jubilee Hills studio.
+        </p>
+
+        <!-- Primary CTAs -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+          <a href="#portfolio" class="w-full sm:w-auto px-8 py-4 rounded-full text-xs font-bold tracking-[0.16em] uppercase bg-gradient-to-r from-brass to-amberWarm text-obsidian shadow-glow-brass hover:opacity-95 transition-all">
+            Explore Projects
+          </a>
+          <a href="#visit-us" class="w-full sm:w-auto px-8 py-4 rounded-full text-xs font-semibold tracking-[0.16em] uppercase border border-hairline bg-graphite/80 text-white hover:border-brass hover:text-brass transition-all flex items-center justify-center gap-2">
+            <svg class="w-4 h-4 text-brass" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            Visit Experience Center
+          </a>
+        </div>
+
+        <!-- Studio Credentials Strip -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-8 border-t border-hairline text-left">
+          <div class="p-4 rounded-xl bg-graphite/75 border border-hairline">
+            <div class="text-2xl font-serif font-bold text-brass">4.6 ★</div>
+            <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-1">142+ Google Reviews</div>
+          </div>
+          <div class="p-4 rounded-xl bg-graphite/75 border border-hairline">
+            <div class="text-2xl font-serif font-bold text-white">UGR &lt; 16</div>
+            <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-1">Anti-Glare Optics</div>
+          </div>
+          <div class="p-4 rounded-xl bg-graphite/75 border border-hairline">
+            <div class="text-2xl font-serif font-bold text-brass">DIALux evo</div>
+            <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-1">Verified Photometrics</div>
+          </div>
+          <div class="p-4 rounded-xl bg-graphite/75 border border-hairline">
+            <div class="text-2xl font-serif font-bold text-white">Live Demos</div>
+            <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-1">Road No. 1, Jubilee Hills</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOUR VALUE PILLARS & PHILOSOPHY                                       -->
+  <!-- ===================================================================== -->
+  <section id="philosophy" class="py-24 bg-graphite border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div class="max-w-2xl">
+          <span class="text-xs font-mono uppercase tracking-[0.22em] text-brass">Design Philosophy</span>
+          <h2 class="text-3xl sm:text-4xl font-serif text-white mt-2">Four Dimensions of Architectural Light</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+          We sculpt shadow and contrast with the same rigor as brightness — ensuring every luminaire delivers measurable spatial, human, and operational value.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Pillar 1 -->
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/50 transition-all group">
+          <div class="w-11 h-11 rounded-xl bg-brass/10 border border-brass/30 flex items-center justify-center text-brass mb-6 group-hover:bg-brass group-hover:text-obsidian transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+            </svg>
+          </div>
+          <div class="text-[10px] font-mono uppercase tracking-widest text-slate-500 mb-1">01 / Architecture</div>
+          <h3 class="text-xl font-serif text-white mb-3">Spatial Value</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Accentuates architectural volume, natural stone grazing, fluted timber textures, and visual hierarchy without flat ceiling clutter.
+          </p>
+          <div class="mt-5 pt-4 border-t border-hairline text-[11px] font-mono text-brass">
+            Focal Contrast &bull; Wall Grazing
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/50 transition-all group">
+          <div class="w-11 h-11 rounded-xl bg-brass/10 border border-brass/30 flex items-center justify-center text-brass mb-6 group-hover:bg-brass group-hover:text-obsidian transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+            </svg>
+          </div>
+          <div class="text-[10px] font-mono uppercase tracking-widest text-slate-500 mb-1">02 / Comfort</div>
+          <h3 class="text-xl font-serif text-white mb-3">Human Value</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Deep-recessed baffles, honeycomb louvers (UGR &lt; 16), flicker-free drivers, and CRI 95+ optics that protect ocular comfort and circadian rhythm.
+          </p>
+          <div class="mt-5 pt-4 border-t border-hairline text-[11px] font-mono text-brass">
+            UGR &lt; 16 &bull; Glare Control
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/50 transition-all group">
+          <div class="w-11 h-11 rounded-xl bg-brass/10 border border-brass/30 flex items-center justify-center text-brass mb-6 group-hover:bg-brass group-hover:text-obsidian transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+            </svg>
+          </div>
+          <div class="text-[10px] font-mono uppercase tracking-widest text-slate-500 mb-1">03 / Precision</div>
+          <h3 class="text-xl font-serif text-white mb-3">Verifiable Value</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Every project is validated in DIALux evo with true IES/LDT photometric files, false-color lux heatmaps, and uniformity audits before installation.
+          </p>
+          <div class="mt-5 pt-4 border-t border-hairline text-[11px] font-mono text-brass">
+            DIALux evo &bull; IES Photometry
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/50 transition-all group">
+          <div class="w-11 h-11 rounded-xl bg-brass/10 border border-brass/30 flex items-center justify-center text-brass mb-6 group-hover:bg-brass group-hover:text-obsidian transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+            </svg>
+          </div>
+          <div class="text-[10px] font-mono uppercase tracking-widest text-slate-500 mb-1">04 / Control</div>
+          <h3 class="text-xl font-serif text-white mb-3">Operable Value</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Clean circuit segregation, DALI-2 &amp; 0-10V dimming protocols, and intuitive architectural scene keypads engineered for effortless daily living.
+          </p>
+          <div class="mt-5 pt-4 border-t border-hairline text-[11px] font-mono text-brass">
+            DALI-2 &bull; Smart Circuiting
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE OPTICAL BEAM & LUX LAB                                    -->
+  <!-- ===================================================================== -->
+  <section id="optical-lab" class="py-24 bg-obsidian border-b border-hairline relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brass/10 border border-brass/30 text-brass text-[11px] font-mono uppercase tracking-widest">
+          Interactive Photometric Lab
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-serif text-white mt-3">Optical Beam &amp; Task-Plane Lux Simulator</h2>
+        <p class="text-sm sm:text-base text-slate-400 mt-2">
+          Test beam angles, mounting heights, and color temperatures in real time to preview beam spread and center illuminance.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-graphite border border-hairline rounded-3xl p-6 sm:p-10 shadow-2xl">
+        
+        <!-- Controls Panel -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- 1. Beam Angle -->
+          <div>
+            <label class="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-2.5">1. Optical Beam Angle</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <button type="button" class="beam-opt-btn px-2.5 py-3 rounded-xl border border-hairline bg-surface text-slate-300 text-xs font-medium text-center transition-all hover:border-slate-500" data-angle="15" data-lumens="1050" data-name="Super Spot">
+                <div class="font-bold">15°</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">Super Spot</div>
+              </button>
+              <button type="button" class="beam-opt-btn active px-2.5 py-3 rounded-xl border border-brass bg-brass/10 text-brass text-xs font-medium text-center transition-all" data-angle="24" data-lumens="1000" data-name="Spot">
+                <div class="font-bold">24°</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">Spot</div>
+              </button>
+              <button type="button" class="beam-opt-btn px-2.5 py-3 rounded-xl border border-hairline bg-surface text-slate-300 text-xs font-medium text-center transition-all hover:border-slate-500" data-angle="36" data-lumens="960" data-name="Accent">
+                <div class="font-bold">36°</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">Accent</div>
+              </button>
+              <button type="button" class="beam-opt-btn px-2.5 py-3 rounded-xl border border-hairline bg-surface text-slate-300 text-xs font-medium text-center transition-all hover:border-slate-500" data-angle="60" data-lumens="1100" data-name="Flood">
+                <div class="font-bold">60°</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">Flood</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Mounting Height Slider -->
+          <div>
+            <div class="flex justify-between items-center text-[11px] font-mono uppercase tracking-wider mb-2">
+              <span class="text-slate-400">2. Mounting Height</span>
+              <span class="text-brass font-semibold text-sm" id="heightValue">10.0 ft (3.05 m)</span>
+            </div>
+            <input type="range" id="ceilingSlider" min="7" max="18" step="0.5" value="10" class="w-full h-2 bg-hairline rounded-lg appearance-none cursor-pointer">
+            <div class="flex justify-between text-[10px] font-mono text-slate-500 mt-1.5">
+              <span>7 ft</span>
+              <span>10 ft</span>
+              <span>14 ft</span>
+              <span>18 ft</span>
+            </div>
+          </div>
+
+          <!-- 3. CCT Selector -->
+          <div>
+            <label class="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-2.5">3. Color Temperature (CCT)</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <button type="button" class="cct-btn px-2.5 py-2.5 rounded-xl border border-hairline bg-surface text-xs font-mono flex items-center justify-center gap-1.5 text-slate-300 hover:border-slate-500 transition-all" data-cct="2400" data-color="#ffaa48">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#ffaa48]"></span>
+                <span>2400K</span>
+              </button>
+              <button type="button" class="cct-btn active px-2.5 py-2.5 rounded-xl border border-brass bg-surface text-xs font-mono flex items-center justify-center gap-1.5 text-white transition-all" data-cct="2700" data-color="#ffbf69">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#ffbf69] shadow-[0_0_8px_#ffbf69]"></span>
+                <span>2700K</span>
+              </button>
+              <button type="button" class="cct-btn px-2.5 py-2.5 rounded-xl border border-hairline bg-surface text-xs font-mono flex items-center justify-center gap-1.5 text-slate-300 hover:border-slate-500 transition-all" data-cct="3000" data-color="#ffd48a">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#ffd48a]"></span>
+                <span>3000K</span>
+              </button>
+              <button type="button" class="cct-btn px-2.5 py-2.5 rounded-xl border border-hairline bg-surface text-xs font-mono flex items-center justify-center gap-1.5 text-slate-300 hover:border-slate-500 transition-all" data-cct="4000" data-color="#f1f5ff">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#f1f5ff]"></span>
+                <span>4000K</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Calculated Output Metrics -->
+          <div class="p-5 rounded-2xl bg-obsidian border border-hairline grid grid-cols-2 gap-4">
+            <div>
+              <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Beam Diameter</div>
+              <div class="text-2xl font-bold font-mono text-white mt-1" id="poolDiameterText">4.25 ft</div>
+              <div class="text-[10px] font-mono text-slate-500 mt-0.5" id="poolDiameterMeters">(1.30 m at floor)</div>
+            </div>
+            <div>
+              <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Center Task-Plane Lux</div>
+              <div class="text-2xl font-bold font-mono text-brass mt-1" id="centerLuxText">460 Lux</div>
+              <div class="text-[10px] font-mono text-slate-500 mt-0.5">Nadir peak estimate</div>
+            </div>
+            <div class="col-span-2 pt-3 border-t border-hairline flex items-center justify-between gap-2">
+              <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400">Recommended Application</span>
+              <span class="text-xs font-medium text-slate-200 text-right" id="recommendedAppText">Artwork, Sculpture &amp; Dining Centerpieces</span>
+            </div>
+          </div>
+
+          <p class="text-[11px] text-slate-500 leading-relaxed">
+            Want to see real anti-glare optics in person? Experience live 15°–60° beam demonstrations at our Jubilee Hills Experience Center.
+          </p>
+        </div>
+
+        <!-- Visual Architectural Canvas -->
+        <div class="lg:col-span-7">
+          <div class="w-full relative h-[440px] bg-obsidian rounded-2xl border border-hairline overflow-hidden flex flex-col justify-between p-6">
+            
+            <!-- Subtle Architectural Wall Texture Lines -->
+            <div class="absolute inset-0 architectural-grid opacity-50 pointer-events-none"></div>
+
+            <!-- Ceiling Plane & Recessed COB Fixture -->
+            <div class="w-full border-b border-dashed border-slate-700 pb-2.5 flex flex-col items-center relative z-20">
+              <span class="text-[10px] font-mono tracking-[0.2em] text-slate-500 uppercase">False Ceiling Plane</span>
+              <div class="mt-2 flex flex-col items-center">
+                <div class="w-16 h-3.5 bg-slate-800 rounded-t border border-slate-600"></div>
+                <div class="w-11 h-2.5 bg-black rounded-b border-x border-b border-slate-700"></div>
+                <div id="fixtureEmitter" class="w-5 h-1.5 bg-[#ffbf69] rounded-full blur-[1px] -mt-1"></div>
+              </div>
+            </div>
+
+            <!-- Dynamic Light Cone SVG -->
+            <svg class="absolute inset-0 w-full h-full pointer-events-none z-10" viewBox="0 0 600 440" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="beamGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffbf69" stop-opacity="0.82" id="gradStart" />
+                  <stop offset="65%" stop-color="#ffbf69" stop-opacity="0.22" id="gradMid" />
+                  <stop offset="100%" stop-color="#ffbf69" stop-opacity="0.03" id="gradEnd" />
+                </linearGradient>
+                <radialGradient id="floorPoolGrad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ffbf69" stop-opacity="0.72" id="poolColorStart" />
+                  <stop offset="72%" stop-color="#ffbf69" stop-opacity="0.14" id="poolColorMid" />
+                  <stop offset="100%" stop-color="#ffbf69" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+
+              <polygon id="beamPolygon" points="300,66 385,380 215,380" fill="url(#beamGradient)" />
+              <line x1="300" y1="66" x2="300" y2="380" stroke="rgba(255,255,255,0.14)" stroke-dasharray="4,4" />
+              <ellipse id="floorEllipse" cx="300" cy="380" rx="85" ry="18" fill="url(#floorPoolGrad)" />
+            </svg>
+
+            <!-- Optical Spec Badges -->
+            <div class="w-full flex flex-wrap justify-between gap-2 text-[10px] font-mono text-slate-400 relative z-20">
+              <div class="bg-graphite/90 px-3 py-1.5 rounded-lg border border-hairline">
+                Shielding: <span class="text-white">35° Deep Baffle</span>
+              </div>
+              <div class="bg-graphite/90 px-3 py-1.5 rounded-lg border border-hairline">
+                Rendering: <span class="text-brass">CRI 95+ Ra</span>
+              </div>
+            </div>
+
+            <!-- Floor Plane -->
+            <div class="w-full border-t border-slate-700 pt-2.5 flex justify-between items-center relative z-20">
+              <span class="text-[10px] font-mono tracking-[0.18em] text-slate-500 uppercase">Finished Floor Level</span>
+              <span class="text-[11px] font-mono text-brass font-semibold" id="beamNameDisplay">24° Spot &bull; 2700K</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SERVICES & JUBILEE HILLS EXPERIENCE CENTER                            -->
+  <!-- ===================================================================== -->
+  <section id="experience-center" class="py-24 bg-graphite border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Experience Center Banner -->
+      <div class="rounded-3xl bg-obsidian border border-brass/30 p-8 sm:p-10 mb-14 relative overflow-hidden shadow-glow-soft">
+        <div class="absolute -right-20 -top-20 w-72 h-72 bg-brass/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div class="lg:col-span-8 space-y-3">
+            <span class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.2em] text-brass">
+              <span class="w-2 h-2 rounded-full bg-brass"></span>
+              Jubilee Hills Experience Center
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-serif text-white leading-tight">
+              Experience Layered Architectural Lighting Live Before You Specify.
+            </h2>
+            <p class="text-sm sm:text-base text-slate-400 leading-relaxed max-w-2xl">
+              Visit our dedicated lighting studio at <strong class="text-slate-200">Plot No. 63, Road No. 1, Park View Enclave, Jubilee Hills</strong> to compare beam angles, anti-glare COB baffles, trimless profiles, warm-dimming scenes, and custom chandeliers in real architectural mockups.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+            <a href="#visit-us" class="w-full text-center px-6 py-3.5 rounded-xl bg-gradient-to-r from-brass to-amberWarm text-obsidian font-bold text-xs uppercase tracking-widest hover:opacity-95 transition-all">
+              Schedule a Live Demo
+            </a>
+            <a href="https://wa.me/919030065650?text=Hello%20The%20Light%20Studio,%20I%20would%20like%20to%20book%20a%20visit%20to%20your%20Jubilee%20Hills%20Experience%20Center." target="_blank" rel="noopener noreferrer" class="w-full text-center px-6 py-3.5 rounded-xl border border-hairline bg-surface text-slate-200 hover:border-brass hover:text-brass font-semibold text-xs uppercase tracking-widest transition-all">
+              WhatsApp +91 90300 65650
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Core Services -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/40 transition-all flex flex-col justify-between">
+          <div>
+            <div class="text-brass font-mono text-[11px] font-semibold mb-2">01 / CONSULTANCY</div>
+            <h3 class="text-lg font-serif text-white mb-3">Architectural Lighting Design</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Concept development, layered ambient-accent-task strategies, and mood curation for luxury residences, villas, and hospitality.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-hairline text-xs text-slate-500 font-mono">
+            Spatial Mood &bull; Layering
+          </div>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/40 transition-all flex flex-col justify-between">
+          <div>
+            <div class="text-brass font-mono text-[11px] font-semibold mb-2">02 / ENGINEERING</div>
+            <h3 class="text-lg font-serif text-white mb-3">DIALux evo &amp; AutoCAD Layouts</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Full 3D photometric lux simulations, false-color heatmaps, ceiling coordinate layouts, and circuit switching schematics.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-hairline text-xs text-slate-500 font-mono">
+            Lux Verified &bull; CAD Ready
+          </div>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/40 transition-all flex flex-col justify-between">
+          <div>
+            <div class="text-brass font-mono text-[11px] font-semibold mb-2">03 / CURATED LUMINAIRES</div>
+            <h3 class="text-lg font-serif text-white mb-3">Anti-Glare COBs &amp; Chandeliers</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Architectural deep-recessed COB spotlights, 48V magnetic tracks, plaster-in linear profiles, and bespoke statement chandeliers.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-hairline text-xs text-slate-500 font-mono">
+            CRI 95+ &bull; Custom Fixtures
+          </div>
+        </div>
+
+        <div class="p-7 rounded-2xl bg-surface border border-hairline hover:border-brass/40 transition-all flex flex-col justify-between">
+          <div>
+            <div class="text-brass font-mono text-[11px] font-semibold mb-2">04 / EXECUTION</div>
+            <h3 class="text-lg font-serif text-white mb-3">BOQ &amp; Luminaire Specification</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Complete fixture schedules, driver allocations, quantity take-offs, value engineering, and on-site aiming &amp; focusing.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-hairline text-xs text-slate-500 font-mono">
+            BOQ Take-Off &bull; Aiming
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Step Architectural Design Process -->
+      <div class="mt-14 pt-12 border-t border-hairline">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-[0.22em] text-brass">Methodology</span>
+            <h3 class="text-2xl sm:text-3xl font-serif text-white mt-1">Our 4-Step Design Process</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 max-w-md">
+            From initial architectural drawings to final night-time aiming on site.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="p-6 rounded-2xl bg-obsidian border border-hairline relative">
+            <div class="text-xs font-mono text-brass mb-2">STEP 01</div>
+            <h4 class="text-base font-serif text-white mb-2">Architectural Study</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">Floor plan review, material palette analysis, ceiling heights, and spatial hierarchy mapping.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-obsidian border border-hairline relative">
+            <div class="text-xs font-mono text-brass mb-2">STEP 02</div>
+            <h4 class="text-base font-serif text-white mb-2">DIALux Simulation</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">3D photometric modeling, false-color lux verification, and glare (UGR) optimization.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-obsidian border border-hairline relative">
+            <div class="text-xs font-mono text-brass mb-2">STEP 03</div>
+            <h4 class="text-base font-serif text-white mb-2">CAD Layouts &amp; BOQ</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">Working RCP drawings, switching &amp; DALI circuits, and itemized luminaire BOQ schedules.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-obsidian border border-hairline relative">
+            <div class="text-xs font-mono text-brass mb-2">STEP 04</div>
+            <h4 class="text-base font-serif text-white mb-2">On-Site Aiming &amp; Commissioning</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">Fixture focusing, beam aiming, scene programming, and final night-time walkthrough.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FILTERABLE PORTFOLIO CASE STUDIES (5 REAL STUDIO CATEGORIES)          -->
+  <!-- ===================================================================== -->
+  <section id="portfolio" class="py-24 bg-obsidian border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-[0.22em] text-brass">Selected Works</span>
+          <h2 class="text-3xl sm:text-4xl font-serif text-white mt-2">Architectural Portfolio</h2>
+          <p class="text-sm text-slate-400 mt-2 max-w-xl">
+            Explore our completed lighting designs across five architectural typologies. Click any project to inspect its scope, lighting layers, and fixture specifications.
+          </p>
+        </div>
+
+        <!-- 5-Category Filter Pills with Live Counts -->
+        <div id="portfolioFilters" class="flex flex-wrap items-center gap-1.5 bg-graphite p-1.5 rounded-2xl sm:rounded-full border border-hairline self-start lg:self-auto">
+          <button type="button" class="portfolio-filter active px-3.5 py-1.5 rounded-full text-xs font-semibold bg-brass text-obsidian transition-all flex items-center gap-1.5" data-filter="all">
+            <span>All</span>
+            <span class="filter-count text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-obsidian/15" data-count="all">26</span>
+          </button>
+          <button type="button" class="portfolio-filter px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-white transition-all flex items-center gap-1.5" data-filter="residential">
+            <span>Residential</span>
+            <span class="filter-count text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-obsidian/50" data-count="residential">7</span>
+          </button>
+          <button type="button" class="portfolio-filter px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-white transition-all flex items-center gap-1.5" data-filter="clubhouses">
+            <span>Clubhouses</span>
+            <span class="filter-count text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-obsidian/50" data-count="clubhouses">4</span>
+          </button>
+          <button type="button" class="portfolio-filter px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-white transition-all flex items-center gap-1.5" data-filter="hospitality">
+            <span>Hospitality</span>
+            <span class="filter-count text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-obsidian/50" data-count="hospitality">5</span>
+          </button>
+          <button type="button" class="portfolio-filter px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-white transition-all flex items-center gap-1.5" data-filter="commercial">
+            <span>Commercial</span>
+            <span class="filter-count text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-obsidian/50" data-count="commercial">6</span>
+          </button>
+          <button type="button" class="portfolio-filter px-3.5 py-1.5 rounded-full text-xs font-medium text-slate-400 hover:text-white transition-all flex items-center gap-1.5" data-filter="landscape">
+            <span>Landscape</span>
+            <span class="filter-count text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-obsidian/50" data-count="landscape">4</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Portfolio Grid -->
+      <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+
+      <!-- Compact Additional Residential Portfolio Directory Strip -->
+      <div id="additionalResidentialStrip" class="mt-12 p-6 sm:p-8 rounded-2xl bg-graphite border border-hairline">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-brass">Residential Directory</span>
+            <h3 class="text-lg font-serif text-white mt-0.5">Additional Completed &amp; Ongoing Residences</h3>
+          </div>
+          <span class="text-[11px] font-mono text-slate-500">Villas &bull; Farmhouses &bull; Gated Communities</span>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Mr. K. Pratap Reddy Farm House</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Village Villa</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Vertex Villa</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Shalibanda Villa</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Mrs. Shraya Residence</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Mr. Krishna (Kakatiya Hills)</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Tower E-05 Rajapushpa</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Karimnagar Residence</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Piyush (Banjara Hills)</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Bujji Venkat (Bachupally)</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Sumadhura</span>
+          <span class="px-3 py-1.5 rounded-lg bg-obsidian border border-hairline text-xs text-slate-300">Aparna</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- CLIENT REVIEWS SECTION (4.6 ★ | 142+ GOOGLE REVIEWS)                  -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-24 bg-graphite border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-[0.22em] text-brass">Client Trust</span>
+          <h2 class="text-3xl sm:text-4xl font-serif text-white mt-2">Trusted by Architects &amp; Homeowners</h2>
+        </div>
+
+        <!-- Google Rating Summary Badge -->
+        <a href="https://www.google.com/maps/place/The+Light+Studio/@17.4302261,78.4168435,1060m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bcb9729a3facec1:0x1ffaac8c40ab488e!8m2!3d17.430221!4d78.4194238!16s%2Fg%2F1hm54nmfw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-4 px-5 py-3.5 rounded-2xl bg-obsidian border border-hairline hover:border-brass/60 transition-all">
+          <div class="text-3xl font-serif font-bold text-white">4.6</div>
+          <div>
+            <div class="text-amber-400 text-sm tracking-wider">★★★★★</div>
+            <div class="text-[11px] font-mono text-slate-400">142+ Google Reviews &rarr;</div>
+          </div>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Review 1 -->
+        <div class="p-7 rounded-2xl bg-surface border border-hairline flex flex-col justify-between">
+          <div>
+            <div class="text-amber-400 text-sm tracking-widest mb-4">★★★★★</div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              "Walking into their Jubilee Hills Experience Center completely changed how we viewed home lighting. The live demonstration of layered lighting — comparing glare-free COB spots against standard downlights — made our decisions effortless."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-hairline flex items-center justify-between">
+            <div>
+              <div class="text-sm font-semibold text-white">Ar. Sandeep Reddy</div>
+              <div class="text-[11px] font-mono text-slate-500">Principal Architect &bull; Hyderabad</div>
+            </div>
+            <span class="text-[10px] font-mono uppercase text-brass">Verified Visit</span>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="p-7 rounded-2xl bg-surface border border-hairline flex flex-col justify-between">
+          <div>
+            <div class="text-amber-400 text-sm tracking-widest mb-4">★★★★★</div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              "Exceptional collection of architectural anti-glare spotlights and custom chandeliers. Their team walked us through our floor plan, suggested exact beam angles and 2700K tones, and delivered a warm, hotel-like sanctuary."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-hairline flex items-center justify-between">
+            <div>
+              <div class="text-sm font-semibold text-white">Priya &amp; Karthik V.</div>
+              <div class="text-[11px] font-mono text-slate-500">Villa Homeowners &bull; Jubilee Hills</div>
+            </div>
+            <span class="text-[10px] font-mono uppercase text-brass">Verified Visit</span>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="p-7 rounded-2xl bg-surface border border-hairline flex flex-col justify-between">
+          <div>
+            <div class="text-amber-400 text-sm tracking-widest mb-4">★★★★★</div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              "Very knowledgeable consultation team. Instead of pushing unnecessary fixtures, they focused on proper lux levels, clean switching circuits, and CRI quality so our marble and veneer finishes look true to color."
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-hairline flex items-center justify-between">
+            <div>
+              <div class="text-sm font-semibold text-white">Raghavendra Rao</div>
+              <div class="text-[11px] font-mono text-slate-500">Interior Designer &bull; Banjara Hills</div>
+            </div>
+            <span class="text-[10px] font-mono uppercase text-brass">Verified Visit</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VISIT OUR EXPERIENCE CENTER & CONSULTATION BOOKING                    -->
+  <!-- ===================================================================== -->
+  <section id="visit-us" class="py-24 bg-obsidian relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-mono uppercase tracking-[0.22em] text-brass">Visit &amp; Consult</span>
+        <h2 class="text-3xl sm:text-4xl font-serif text-white mt-2">Visit Our Jubilee Hills Experience Center</h2>
+        <p class="text-sm sm:text-base text-slate-400 mt-2">
+          Bring your architectural floor plans or drop in for a guided live lighting demonstration.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left Column: Interactive Dark Map + Real Studio Details -->
+        <div class="lg:col-span-6 space-y-6">
+
+          <!-- Embedded Dark-Styled Google Map -->
+          <div class="rounded-3xl overflow-hidden border border-hairline bg-graphite shadow-2xl">
+            <div class="relative h-72 sm:h-80 w-full bg-obsidian">
+              <iframe
+                title="The Light Studio — Jubilee Hills, Hyderabad Map"
+                src="https://maps.google.com/maps?q=17.430221,78.4194238&z=16&output=embed"
+                class="w-full h-full border-0 dark-map-iframe"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-hairline bg-surface">
+              <div>
+                <div class="text-xs font-mono uppercase tracking-wider text-brass">Park View Enclave &bull; Jubilee Hills</div>
+                <div class="text-sm text-white font-medium mt-0.5">Plot No. 63, Road No. 1, Hyderabad 500033</div>
+              </div>
+              <a href="https://www.google.com/maps/place/The+Light+Studio/@17.4302261,78.4168435,1060m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bcb9729a3facec1:0x1ffaac8c40ab488e!8m2!3d17.430221!4d78.4194238!16s%2Fg%2F1hm54nmfw" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brass text-obsidian font-bold text-xs uppercase tracking-wider hover:opacity-90 transition-all">
+                Get Directions on Google Maps &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Studio Address, Hours & Direct Contact Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-graphite border border-hairline">
+              <div class="text-[10px] font-mono uppercase tracking-widest text-brass mb-1.5">Experience Center Address</div>
+              <p class="text-sm text-slate-200 leading-relaxed">
+                2nd Floor, Plot No. 63, Road No. 1,<br>
+                Park View Enclave, Jubilee Hills,<br>
+                Hyderabad, Telangana 500033
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-graphite border border-hairline">
+              <div class="text-[10px] font-mono uppercase tracking-widest text-brass mb-1.5">Operating Hours</div>
+              <p class="text-sm text-slate-200 leading-relaxed">
+                <span class="text-white font-medium">Mon – Sat:</span> 10:30 AM – 8:00 PM<br>
+                <span class="text-slate-400">Sunday:</span> Closed
+              </p>
+              <div class="mt-2 text-[11px] font-mono text-slate-500">Email: info@thelightstudio.in</div>
+            </div>
+          </div>
+
+          <!-- Studio Address, Hours & Direct Contact Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-graphite border border-hairline">
+              <div class="text-[10px] font-mono uppercase tracking-widest text-brass mb-1.5">Experience Center Address</div>
+              <p class="text-sm text-slate-200 leading-relaxed">
+                2nd Floor, Plot No. 63, Road No. 1,<br>
+                Park View Enclave, Jubilee Hills,<br>
+                Hyderabad, Telangana 500034
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-graphite border border-hairline">
+              <div class="text-[10px] font-mono uppercase tracking-widest text-brass mb-1.5">Operating Hours</div>
+              <p class="text-sm text-slate-200 leading-relaxed">
+                <span class="text-white font-medium">Mon – Sat:</span> 10:30 AM – 8:00 PM<br>
+                <span class="text-slate-400">Sunday:</span> Closed
+              </p>
+              <div class="mt-2 text-[11px] font-mono text-slate-500">Web: thelightstudio.in</div>
+            </div>
+          </div>
+
+          <!-- Direct Call & WhatsApp Action Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <a href="tel:+919030065650" class="flex items-center justify-center gap-2.5 py-3.5 px-5 rounded-2xl bg-surface border border-hairline hover:border-brass text-white text-xs font-mono font-semibold uppercase tracking-wider transition-all">
+              <svg class="w-4 h-4 text-brass" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              Call +91 90300 65650
+            </a>
+
+            <a href="https://wa.me/919030065650?text=Hello%20The%20Light%20Studio,%20I%20would%20like%20to%20inquire%20about%20architectural%20lighting%20consultancy." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 py-3.5 px-5 rounded-2xl bg-emerald-600/15 border border-emerald-500/35 text-emerald-300 hover:bg-emerald-600 hover:text-white text-xs font-mono font-semibold uppercase tracking-wider transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.634.074-1.849-.434-1.464-.61-2.41-2.1-2.483-2.197-.074-.097-.585-.778-.585-1.482 0-.705.369-1.05.5-1.196.13-.146.284-.183.38-.183.095 0 .191.002.274.006.088.005.204-.033.32.245.12.288.409.998.445 1.071.036.073.06.158.012.254-.048.098-.073.158-.145.244-.073.085-.154.19-.22.255-.073.072-.149.151-.064.296.085.146.377.623.81 1.009.559.497 1.03.651 1.176.724.145.073.23.06.315-.037.085-.097.364-.425.461-.571.097-.146.194-.122.327-.073.133.049.849.4 1 .473.151.073.25.109.288.17.037.06.037.352-.107.757z"/>
+              </svg>
+              WhatsApp Studio
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Project & Experience Center Visit Booking Form -->
+        <div class="lg:col-span-6">
+          <div class="p-7 sm:p-9 rounded-3xl bg-graphite border border-hairline shadow-2xl">
+            <h3 class="text-2xl font-serif text-white">Book a Studio Visit or Consultation</h3>
+            <p class="text-xs text-slate-400 mt-1.5 mb-6">
+              Reserve a dedicated slot at our Jubilee Hills Experience Center or request a DIALux &amp; BOQ consultation.
+            </p>
+
+            <form id="bookingForm" class="space-y-4" onsubmit="handleBookingSubmit(event)">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="clientName" class="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">Full Name *</label>
+                  <input id="clientName" type="text" required placeholder="e.g. Ar. Vikram Sharma" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-hairline text-slate-200 text-sm focus:border-brass focus:outline-none transition-colors">
+                </div>
+                <div>
+                  <label for="clientPhone" class="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">Phone / WhatsApp *</label>
+                  <input id="clientPhone" type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-hairline text-slate-200 text-sm focus:border-brass focus:outline-none transition-colors">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="projectType" class="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">Project Category</label>
+                  <select id="projectType" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-hairline text-slate-200 text-sm focus:border-brass focus:outline-none transition-colors">
+                    <option value="Residential">Residential (Villa / Farmhouse / Home)</option>
+                    <option value="Clubhouse">Clubhouse &amp; Amenities</option>
+                    <option value="Hospitality">Hospitality (Restaurant / Bar / Lounge)</option>
+                    <option value="Commercial">Commercial / Office / Healthcare</option>
+                    <option value="Landscape">Landscape &amp; Facade Illumination</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="constructionStage" class="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">Construction Stage</label>
+                  <select id="constructionStage" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-hairline text-slate-200 text-sm focus:border-brass focus:outline-none transition-colors">
+                    <option value="Architectural Concept Stage">Architectural Concept Stage</option>
+                    <option value="False Ceiling & Electrical">False Ceiling &amp; Electrical</option>
+                    <option value="Fixture Selection & BOQ">Fixture Selection &amp; BOQ</option>
+                    <option value="Renovation / Upgrade">Renovation / Upgrade</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="visitNotes" class="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">Preferred Visit Date / Project Notes</label>
+                <textarea id="visitNotes" rows="4" placeholder="Mention your preferred day/time (Mon–Sat, 10:30 AM – 8:00 PM), approximate area in sq. ft., or specific requirements (anti-glare COBs, chandeliers, DIALux simulation)..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-hairline text-slate-200 text-sm focus:border-brass focus:outline-none transition-colors"></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <button type="submit" class="flex-1 py-4 px-6 rounded-xl text-xs font-bold uppercase tracking-widest bg-gradient-to-r from-brass to-amberWarm text-obsidian shadow-glow-brass hover:opacity-95 transition-all">
+                  Confirm Booking Request
+                </button>
+                <button type="button" onclick="sendBookingViaWhatsApp()" class="py-4 px-5 rounded-xl text-xs font-semibold uppercase tracking-wider border border-emerald-500/40 bg-emerald-600/15 text-emerald-300 hover:bg-emerald-600 hover:text-white transition-all">
+                  Send via WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PROJECT SPECIFICATIONS MODAL                                          -->
+  <!-- ===================================================================== -->
+  <div id="projectModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-graphite border border-hairline rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl">
+      <button type="button" onclick="closeProjectModal()" aria-label="Close modal" class="absolute top-5 right-5 p-2 rounded-lg text-slate-400 hover:text-white hover:bg-surface transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CONFIRMATION TOAST NOTIFICATION                                       -->
+  <!-- ===================================================================== -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden max-w-sm p-4 rounded-2xl bg-graphite border border-brass/50 shadow-2xl">
+    <div class="flex items-start gap-3">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 mt-1.5 shrink-0"></span>
+      <div>
+        <div class="text-xs font-bold uppercase tracking-wider text-white">Request Received</div>
+        <p id="toastMessage" class="text-xs text-slate-300 mt-1 leading-relaxed">
+          Thank you! Our Jubilee Hills studio team will confirm your visit shortly.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-graphite border-t border-hairline py-14 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-hairline">
+
+        <!-- Brand & Framed Logo -->
+        <div class="md:col-span-5 flex items-start gap-4">
+          <div class="w-14 h-14 p-1.5 rounded-xl bg-obsidian border border-hairline shrink-0 flex items-center justify-center">
+            <svg viewBox="0 0 100 100" class="w-full h-full text-white fill-current" aria-hidden="true">
+              <rect x="4" y="8" width="92" height="4" rx="0.5" />
+              <g transform="translate(15, 50) rotate(-90)">
+                <text x="0" y="0" font-family="'Bodoni Moda', serif" font-weight="700" font-size="14" letter-spacing="2" text-anchor="middle">THE</text>
+              </g>
+              <text x="23" y="46" font-family="'Bodoni Moda', serif" font-weight="700" font-size="27" letter-spacing="1.5">LIGHT</text>
+              <text x="6" y="80" font-family="'Bodoni Moda', serif" font-weight="700" font-size="26" letter-spacing="1.5">STUDIO</text>
+              <rect x="4" y="88" width="92" height="4" rx="0.5" />
+            </svg>
+          </div>
+          <div>
+            <div class="font-serif font-bold text-white text-base tracking-[0.18em] uppercase">The Light Studio</div>
+            <p class="text-slate-400 mt-1 italic font-serif">"Light the architecture, not just the space."</p>
+            <p class="text-[11px] font-mono text-slate-500 mt-2">thelightstudio.in</p>
+          </div>
+        </div>
+
+        <!-- Address & Hours -->
+        <div class="md:col-span-4 space-y-2">
+          <div class="text-[10px] font-mono uppercase tracking-widest text-brass">Jubilee Hills Experience Center</div>
+          <p class="leading-relaxed">
+            2nd Floor, Plot No. 63, Road No. 1, Park View Enclave,<br>
+            Jubilee Hills, Hyderabad, Telangana 500033
+          </p>
+          <p class="text-slate-500">Mon – Sat: 10:30 AM – 8:00 PM &bull; Sunday: Closed</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="md:col-span-3 space-y-2">
+          <div class="text-[10px] font-mono uppercase tracking-widest text-brass">Direct Studio Contact</div>
+          <div><a href="tel:+919030065650" class="text-white hover:text-brass font-mono transition-colors">+91 90300 65650</a></div>
+          <div><a href="mailto:info@thelightstudio.in" class="text-slate-300 hover:text-brass font-mono transition-colors">info@thelightstudio.in</a></div>
+          <div>
+            <a href="https://wa.me/919030065650" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-mono">WhatsApp Experience Center</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
+        <div>&copy; 2026 The Light Studio. All Rights Reserved.</div>
+        <div class="flex items-center gap-6">
+          <a href="#philosophy" class="hover:text-brass transition-colors">Philosophy</a>
+          <a href="#optical-lab" class="hover:text-brass transition-colors">Optical Lab</a>
+          <a href="#portfolio" class="hover:text-brass transition-colors">Portfolio</a>
+          <a href="#visit-us" class="hover:text-brass transition-colors">Visit Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE APPLICATION LOGIC                                         -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // 2. Interactive Optical Beam & Lux Simulator
+    let simAngle = 24;
+    let simLumens = 1000;
+    let simHeightFt = 10.0;
+    let simCct = 2700;
+    let simColor = '#ffbf69';
+    let simName = 'Spot';
+
+    const beamButtons = document.querySelectorAll('.beam-opt-btn');
+    const cctButtons = document.querySelectorAll('.cct-btn');
+    const ceilingSlider = document.getElementById('ceilingSlider');
+    const heightValueText = document.getElementById('heightValue');
+    const poolDiameterText = document.getElementById('poolDiameterText');
+    const poolDiameterMeters = document.getElementById('poolDiameterMeters');
+    const centerLuxText = document.getElementById('centerLuxText');
+    const recommendedAppText = document.getElementById('recommendedAppText');
+    const beamNameDisplay = document.getElementById('beamNameDisplay');
+
+    const beamPolygon = document.getElementById('beamPolygon');
+    const floorEllipse = document.getElementById('floorEllipse');
+    const gradStart = document.getElementById('gradStart');
+    const gradMid = document.getElementById('gradMid');
+    const gradEnd = document.getElementById('gradEnd');
+    const poolColorStart = document.getElementById('poolColorStart');
+    const poolColorMid = document.getElementById('poolColorMid');
+    const fixtureEmitter = document.getElementById('fixtureEmitter');
+
+    function updateSimulation() {
+      const heightMeters = simHeightFt * 0.3048;
+      const halfAngleRad = (simAngle / 2) * (Math.PI / 180);
+
+      // Floor beam diameter in ft and meters
+      const diameterFt = 2 * simHeightFt * Math.tan(halfAngleRad);
+      const diameterM = diameterFt * 0.3048;
+
+      // Center task-plane illuminance (approx nadir lux)
+      const solidAngle = 2 * Math.PI * (1 - Math.cos(halfAngleRad));
+      const peakCandela = simLumens / Math.max(solidAngle, 0.04);
+      const luxAtFloor = Math.round(peakCandela / (heightMeters * heightMeters));
+
+      // Update text readouts
+      heightValueText.textContent = `${simHeightFt.toFixed(1)} ft (${heightMeters.toFixed(2)} m)`;
+      poolDiameterText.textContent = `${diameterFt.toFixed(2)} ft`;
+      poolDiameterMeters.textContent = `(${diameterM.toFixed(2)} m at floor)`;
+      centerLuxText.textContent = `${luxAtFloor.toLocaleString()} Lux`;
+      beamNameDisplay.textContent = `${simAngle}° ${simName} • ${simCct}K`;
+
+      const appMap = {
+        15: 'High-Ceiling Pin Spotting, Sculptures & Tabletop Drama',
+        24: 'Artwork, Marble Grazing & Dining Centerpieces',
+        36: 'Living Room Accent Layers & Hospitality Lounges',
+        60: 'General Ambient Fill, Corridors & Workplane Uniformity'
+      };
+      recommendedAppText.textContent = appMap[simAngle] || 'Architectural Accent Illumination';
+
+      // Update SVG beam cone
+      const ceilingY = 66;
+      const floorY = 380;
+      const apexX = 300;
+      const visualHalfWidth = Math.min(265, Math.tan(halfAngleRad) * 260 * (simHeightFt / 10));
+      beamPolygon.setAttribute('points', `${apexX},${ceilingY} ${(apexX + visualHalfWidth).toFixed(1)},${floorY} ${(apexX - visualHalfWidth).toFixed(1)},${floorY}`);
+      floorEllipse.setAttribute('rx', visualHalfWidth.toFixed(1));
+
+      // Update CCT colors
+      gradStart.setAttribute('stop-color', simColor);
+      gradMid.setAttribute('stop-color', simColor);
+      gradEnd.setAttribute('stop-color', simColor);
+      poolColorStart.setAttribute('stop-color', simColor);
+      poolColorMid.setAttribute('stop-color', simColor);
+      fixtureEmitter.style.backgroundColor = simColor;
+    }
+
+    beamButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        beamButtons.forEach(b => {
+          b.classList.remove('active', 'border-brass', 'bg-brass/10', 'text-brass');
+          b.classList.add('border-hairline', 'bg-surface', 'text-slate-300');
+        });
+        btn.classList.add('active', 'border-brass', 'bg-brass/10', 'text-brass');
+        btn.classList.remove('border-hairline', 'bg-surface', 'text-slate-300');
+
+        simAngle = parseFloat(btn.dataset.angle);
+        simLumens = parseFloat(btn.dataset.lumens);
+        simName = btn.dataset.name;
+        updateSimulation();
+      });
+    });
+
+    ceilingSlider.addEventListener('input', (e) => {
+      simHeightFt = parseFloat(e.target.value);
+      updateSimulation();
+    });
+
+    cctButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        cctButtons.forEach(b => {
+          b.classList.remove('active', 'border-brass', 'text-white');
+          b.classList.add('border-hairline', 'text-slate-300');
+        });
+        btn.classList.add('active', 'border-brass', 'text-white');
+        btn.classList.remove('border-hairline', 'text-slate-300');
+
+        simCct = parseInt(btn.dataset.cct, 10);
+        simColor = btn.dataset.color;
+        updateSimulation();
+      });
+    });
+
+    updateSimulation();
+
+    // 3. Real Studio Portfolio Data (5 Filterable Categories)
+    const portfolioProjects = [
+      // RESIDENTIAL (7)
+      {
+        id: 'madhu-farmhouse',
+        category: 'residential',
+        categoryLabel: 'Residential',
+        title: 'Madhu Farm House',
+        location: 'Hyderabad',
+        summary: 'Full residential lighting layout with layered 2700K/3000K ambient & accent optics, warm perimeter coves, and landscape integration.',
+        highlight: '2700K / 3000K • Layered Coves',
+        accentGlow: 'rgba(223,183,118,0.22)',
+        scope: 'Complete interior & exterior architectural lighting layout for a luxury private farmhouse.',
+        layers: 'Warm 2700K perimeter coves, glare-free 24° recessed accents, and dark-sky compliant garden uplighting.',
+        fixtures: 'Deep-recessed anti-glare COB downlights, concealed linear cove profiles, IP67 exterior grazers.',
+        outcome: 'Seamless indoor-outdoor visual transition with UGR < 16 comfort across living and veranda zones.'
+      },
+      {
+        id: 'paradise-vijayawada',
+        category: 'residential',
+        categoryLabel: 'Residential',
+        title: 'Paradise Vijayawada',
+        location: 'Vijayawada',
+        summary: 'G+2 & Terrace Residence featuring full BOQ & floor-wise lighting using Bosca 12W, Veen 12W, Polo 18W, Steam 15W, and 34m Curtain Glazer.',
+        highlight: 'G+2 + Terrace • Full BOQ',
+        accentGlow: 'rgba(245,158,11,0.20)',
+        scope: 'Floor-wise architectural lighting design, working drawings, and itemized luminaire BOQ for G+2 & Terrace.',
+        layers: 'Task-oriented downlighting, vertical curtain grazing (34m run), and terrace ambient illumination.',
+        fixtures: 'Bosca 12W, Veen 12W, Polo 18W, Steam 15W, and 34m continuous Curtain Glazer profiles.',
+        outcome: 'Verified lux distribution across all three levels with zero ceiling clutter and streamlined procurement.'
+      },
+      {
+        id: 'kadiri-rajesh',
+        category: 'residential',
+        categoryLabel: 'Residential',
+        title: 'Kadiri Rajesh Residence',
+        location: 'Hyderabad',
+        summary: 'Complete electrical & architectural lighting working drawings with glare-controlled recessed optics and feature wall grazing.',
+        highlight: '2700K • UGR < 14',
+        accentGlow: 'rgba(223,183,118,0.24)',
+        scope: 'End-to-end architectural lighting and electrical working drawings for a bespoke luxury residence.',
+        layers: 'Deep-baffle accent spots for statuario marble and timber surfaces paired with soft indirect cove fill.',
+        fixtures: 'Deep-recessed snoot COBs (CRI 95+), warm-white linear coves, and dedicated circuit switching.',
+        outcome: 'Calm, hotel-grade visual hierarchy highlighting architectural finishes without harsh ceiling glare.'
+      },
+      {
+        id: 'mahesh-reddy',
+        category: 'residential',
+        categoryLabel: 'Residential',
+        title: 'Mr. Mahesh Reddy Residence',
+        location: 'Hyderabad',
+        summary: 'East Elevation facade lighting accentuating architectural massing, vertical louvers, and cantilevered depth at night.',
+        highlight: 'East Elevation • Facade',
+        accentGlow: 'rgba(251,191,36,0.18)',
+        scope: 'Exterior East Elevation facade illumination designed to celebrate architectural geometry after dusk.',
+        layers: 'Narrow-beam vertical grazing, concealed soffit wash, and warm perimeter silhouette highlighting.',
+        fixtures: 'IP66 architectural wall grazers, narrow-optic facade uplights, and concealed linear strips.',
+        outcome: 'Refined nighttime street presence with controlled light spill and weather-sealed longevity.'
+      },
+      {
+        id: 'nazeer-res-3',
+        category: 'residential',
+        categoryLabel: 'Residential',
+        title: 'Nazeer Residence-3',
+        location: 'Hyderabad',
+        summary: 'Interior lighting layout with precision downlights, architectural coves, and balanced warm-white illumination.',
+        highlight: '3000K • Interior Layout',
+        accentGlow: 'rgba(223,183,118,0.19)',
+        scope: 'Comprehensive interior lighting layout covering living, dining, bedrooms, and circulation corridors.',
+        layers: 'Precision recessed downlights combined with continuous architectural ceiling coves.',
+        fixtures: 'Anti-glare architectural COBs, concealed cove profiles, and warm accent wall washers.',
+        outcome: 'Balanced visual comfort and crisp material rendering across every room.'
+      },
+      {
+        id: 'goyal-residence',
+        category: 'residential',
+        categoryLabel: 'Residential',
+        title: 'Goyal Residence',
+        location: 'Hyderabad',
+        summary: 'Interior LGF Executive Office (Fighter 15W & 16m linear profile) combined with exterior elevation lighting.',
+        highlight: 'Fighter 15W • 16m Profile',
+        accentGlow: 'rgba(245,158,11,0.18)',
+        scope: 'Dual-scope project covering the Lower Ground Floor Executive Office and exterior architectural elevation.',
+        layers: 'High-uniformity office task lighting paired with warm architectural exterior facade accents.',
+        fixtures: 'Fighter 15W architectural luminaires, 16m continuous linear profiles, and IP65 elevation fixtures.',
+        outcome: 'Ergonomic executive workspace during the day and distinguished residential elevation at night.'
+      },
+      {
+        id: 'laxma-reddy',
+        category: 'residential',
+        categoryLabel: 'Residential',
+        title: 'Mr. Laxma Reddy Farm House',
+        location: 'Moinabad',
+        summary: 'Luxury farmhouse interior & veranda lighting designed for serene evening retreats and warm hospitality.',
+        highlight: 'Moinabad • Farmhouse',
+        accentGlow: 'rgba(223,183,118,0.20)',
+        scope: 'Interior and semi-open veranda lighting design for a private weekend farmhouse in Moinabad.',
+        layers: 'Warm 2700K ambient wash, veranda ceiling accents, and subtle perimeter pathway guidance.',
+        fixtures: 'Recessed warm COB downlights, weather-resistant veranda fixtures, and decorative accents.',
+        outcome: 'Inviting, low-glare evening atmosphere harmonized with the surrounding natural estate.'
+      },
+
+      // CLUBHOUSES (4)
+      {
+        id: 'sukhii-ubuntu',
+        category: 'clubhouses',
+        categoryLabel: 'Clubhouses',
+        title: 'Sukhii Ubuntu Club House 1',
+        location: 'Hyderabad',
+        summary: 'Multi-level clubhouse interior lighting, custom linear profile modules, and stilt floor false ceiling / RCP lighting.',
+        highlight: 'Multi-Level • RCP & Profiles',
+        accentGlow: 'rgba(167,139,250,0.20)',
+        scope: 'Complete multi-level clubhouse interior lighting including stilt floor RCP and custom profile modules.',
+        layers: 'Architectural linear ceiling runs, lobby feature accents, and uniform stilt-floor circulation lighting.',
+        fixtures: 'Custom recessed linear profile modules, high-efficiency downlights, and architectural wall washers.',
+        outcome: 'Cohesive, upscale community amenity experience from arrival stilt to top-level lounges.'
+      },
+      {
+        id: 'sukhi-project-2-club',
+        category: 'clubhouses',
+        categoryLabel: 'Clubhouses',
+        title: 'Sukhi Project-2 Clubhouse',
+        location: 'Hyderabad',
+        summary: 'Architectural clubhouse interior and facade elevation lighting engineered for visual drama and operational efficiency.',
+        highlight: 'Interior & Elevation',
+        accentGlow: 'rgba(167,139,250,0.18)',
+        scope: 'Integrated interior amenity lighting and exterior facade elevation design for Sukhi Project-2.',
+        layers: 'Double-height lobby accents, multi-purpose hall dimming zones, and exterior architectural grazing.',
+        fixtures: 'High-lumen deep-baffle spots, linear facade grazers, and multi-scene switching circuits.',
+        outcome: 'Landmark community clubhouse presence with durable, energy-optimized luminaire schedules.'
+      },
+      {
+        id: 'kompally-clubhouse',
+        category: 'clubhouses',
+        categoryLabel: 'Clubhouses',
+        title: 'Kompally Clubhouse',
+        location: 'Kompally, Hyderabad',
+        summary: 'Amenity, lounge, and circulation lighting design balancing welcoming warmth with functional task lux.',
+        highlight: 'Amenity & Lounge',
+        accentGlow: 'rgba(223,183,118,0.20)',
+        scope: 'Architectural lighting design across lounge zones, indoor amenities, and circulation corridors.',
+        layers: 'Warm lounge ambient fill, focused activity task lighting, and glare-free corridor guidance.',
+        fixtures: 'Recessed architectural COBs, suspended linear accents, and indirect cove systems.',
+        outcome: 'Comfortable, adaptable lighting environments tailored for diverse resident activities.'
+      },
+      {
+        id: 'harihara-clubhouse',
+        category: 'clubhouses',
+        categoryLabel: 'Clubhouses',
+        title: 'Harihara Club House',
+        location: 'Hyderabad',
+        summary: 'Multi-floor architectural lighting layouts and exterior elevation illumination for a signature residential clubhouse.',
+        highlight: 'Multi-Floor & Facade',
+        accentGlow: 'rgba(167,139,250,0.17)',
+        scope: 'Multi-floor interior RCP lighting layouts paired with exterior architectural elevation lighting.',
+        layers: 'Layered interior hospitality-style zones and crisp exterior vertical wall grazing.',
+        fixtures: 'Anti-glare recessed spotlights, linear architectural profiles, and IP65 exterior grazers.',
+        outcome: 'Unified architectural identity across all interior floors and the nighttime exterior facade.'
+      },
+
+      // HOSPITALITY (5)
+      {
+        id: 'mob-bar',
+        category: 'hospitality',
+        categoryLabel: 'Hospitality',
+        title: 'M.O.B Bar & Restaurant',
+        location: 'Hyderabad',
+        summary: 'Full renovation lighting layout engineered for moody hospitality ambiance, low-glare pin spots, and warm 2400K–2700K grazing.',
+        highlight: '2400K–2700K • Pin Spots',
+        accentGlow: 'rgba(217,119,6,0.28)',
+        scope: 'Complete renovation lighting layout for an upscale bar and dining destination in Hyderabad.',
+        layers: 'Ultra-narrow 15° tabletop pin spots, low-lux moody ambient fill, and concealed brass back-bar grazing.',
+        fixtures: '15° honeycomb-louver pin spots, 2400K warm-dim linear strips, and DALI dimming controls.',
+        outcome: 'Intimate, high-contrast hospitality atmosphere with CRI 95+ food and cocktail color fidelity.'
+      },
+      {
+        id: 'kobe-sizzlers',
+        category: 'hospitality',
+        categoryLabel: 'Hospitality',
+        title: 'Kobe Sizzlers',
+        location: 'Hyderabad',
+        summary: 'Complete dining electrical and atmospheric lighting plan balancing table focus with comfortable guest circulation.',
+        highlight: 'Dining & Electrical Plan',
+        accentGlow: 'rgba(245,158,11,0.24)',
+        scope: 'Full dining room electrical and architectural lighting layout for Kobe Sizzlers.',
+        layers: 'Focused warm dining-table illumination paired with subtle wall accents and service-zone clarity.',
+        fixtures: 'Warm 2700K/3000K recessed accents, decorative pendants, and zoned dimming circuits.',
+        outcome: 'Vibrant, appetizing dining ambiance with effortless operational control for staff.'
+      },
+      {
+        id: 'oris-restaurant',
+        category: 'hospitality',
+        categoryLabel: 'Hospitality',
+        title: 'Oris Restaurant',
+        location: 'Hyderabad',
+        summary: 'Exterior facade elevation illumination engineered for refined nighttime street presence and brand visibility.',
+        highlight: 'Facade Elevation',
+        accentGlow: 'rgba(217,119,6,0.22)',
+        scope: 'Exterior architectural facade elevation lighting for Oris Restaurant.',
+        layers: 'Controlled architectural grazing, signage-friendly contrast, and warm entrance welcome lighting.',
+        fixtures: 'IP66 narrow-beam facade grazers and shielded exterior uplights.',
+        outcome: 'Distinctive nighttime curb appeal that draws guests in without harsh glare.'
+      },
+      {
+        id: 'kompally-brew',
+        category: 'hospitality',
+        categoryLabel: 'Hospitality',
+        title: 'Kompally Brew',
+        location: 'Kompally, Hyderabad',
+        summary: 'Brewery & lounge layered accent and bar-counter lighting creating dynamic day-to-night transitions.',
+        highlight: 'Brewery & Bar Counter',
+        accentGlow: 'rgba(245,158,11,0.22)',
+        scope: 'Interior architectural lighting for brewery seating, bar counter, and lounge zones.',
+        layers: 'Warm back-bar illumination, directional track accents, and dimmable ambient layers.',
+        fixtures: 'Track-mounted anti-glare spots, concealed bar-edge LEDs, and warm architectural pendants.',
+        outcome: 'Energetic yet intimate brewery ambiance with flexible scene control.'
+      },
+      {
+        id: 'nail-ishq',
+        category: 'hospitality',
+        categoryLabel: 'Hospitality',
+        title: 'Nail Ishq',
+        location: 'Hyderabad',
+        summary: 'High-CRI (95+) boutique salon and retail task lighting engineered for true color accuracy and luxury comfort.',
+        highlight: 'CRI 95+ • Boutique Salon',
+        accentGlow: 'rgba(236,72,153,0.18)',
+        scope: 'Boutique salon and retail lighting layout prioritizing color rendering and shadow-free task clarity.',
+        layers: 'High-CRI workstation task lighting paired with soft, flattering perimeter wall wash.',
+        fixtures: 'CRI 95+ 3000K/4000K recessed downlights, mirror-integrated linear profiles, and display spots.',
+        outcome: 'Accurate color perception for salon artistry within a relaxing luxury boutique setting.'
+      },
+
+      // COMMERCIAL (6)
+      {
+        id: 'office-7a',
+        category: 'commercial',
+        categoryLabel: 'Commercial',
+        title: 'Office @ 7A',
+        location: 'Hyderabad',
+        summary: 'Modern corporate office featuring 5mm magnetic track systems, reception grazing, conference room, and workstation task illumination.',
+        highlight: '5mm Magnetic Track',
+        accentGlow: 'rgba(56,189,248,0.20)',
+        scope: 'Turnkey architectural lighting layout for a contemporary corporate office.',
+        layers: '5mm ultra-slim magnetic track runs, executive reception grazing, and glare-free workstation illumination.',
+        fixtures: '5mm recessed magnetic tracks, modular anti-glare track spots, and suspended linear conference lights.',
+        outcome: 'Sleek architectural ceiling aesthetic paired with productive, low-glare office lux levels.'
+      },
+      {
+        id: 'sindhu-escon',
+        category: 'commercial',
+        categoryLabel: 'Commercial',
+        title: 'Sindhu Escon Office',
+        location: 'Hyderabad',
+        summary: 'Ergonomic corporate workspace lighting engineered for UGR < 19 visual comfort and sustained focus.',
+        highlight: 'UGR < 19 • Workspace',
+        accentGlow: 'rgba(148,163,184,0.22)',
+        scope: 'Corporate office lighting design focused on visual ergonomics and uniform task-plane illuminance.',
+        layers: 'Uniform 4000K workstation ambient runs with warm 3000K breakout and reception accents.',
+        fixtures: 'Micro-prismatic linear luminaires, low-glare downlights, and zoned office switching.',
+        outcome: 'Zero VDT screen glare and code-compliant 500-lux workplane uniformity.'
+      },
+      {
+        id: 'bnr-hills-hospital',
+        category: 'commercial',
+        categoryLabel: 'Commercial',
+        title: 'BNR Hills Hospital',
+        location: 'Hyderabad',
+        summary: 'Healthcare-grade lighting layout balancing patient visual comfort with clinical task lux requirements.',
+        highlight: 'Healthcare • Clinical Lux',
+        accentGlow: 'rgba(56,189,248,0.18)',
+        scope: 'Architectural and clinical lighting layout for BNR Hills Hospital.',
+        layers: 'Glare-free patient recovery illumination, clean corridor guidance, and high-lux clinical examination zones.',
+        fixtures: 'Flicker-free medical-grade panels, indirect patient-room coves, and high-CRI task lights.',
+        outcome: 'Calming, healing-oriented patient spaces alongside reliable clinical visibility.'
+      },
+      {
+        id: 'gagan-office',
+        category: 'commercial',
+        categoryLabel: 'Commercial',
+        title: 'Gagan Office',
+        location: 'Mumbai',
+        summary: 'Executive commercial office lighting design tailored for clean architectural lines and modern boardrooms.',
+        highlight: 'Mumbai • Executive Office',
+        accentGlow: 'rgba(148,163,184,0.20)',
+        scope: 'Commercial office lighting consultancy and luminaire specification in Mumbai.',
+        layers: 'Linear architectural task runs, boardroom focal lighting, and warm executive cabin accents.',
+        fixtures: 'Suspended linear profiles, deep-recessed architectural COBs, and dimming controls.',
+        outcome: 'Refined executive environment balancing aesthetic prestige with daily work comfort.'
+      },
+      {
+        id: 'convention-center',
+        category: 'commercial',
+        categoryLabel: 'Commercial',
+        title: 'Convention Center',
+        location: '3rd & Mezzanine Floor',
+        summary: 'Large-volume architectural ceiling and event lighting engineered for high mounting heights and flexible scenes.',
+        highlight: '3rd & Mezzanine Floor',
+        accentGlow: 'rgba(223,183,118,0.22)',
+        scope: 'Architectural lighting design for the 3rd Floor and Mezzanine volumes of a large convention center.',
+        layers: 'High-output narrow-beam downlighting, architectural ceiling coves, and event dimming zones.',
+        fixtures: 'High-bay architectural COB downlights, continuous cove profiles, and multi-scene dimmers.',
+        outcome: 'Grand, adaptable event illumination capable of shifting from conferences to gala banquets.'
+      },
+      {
+        id: 'younus-kokapet',
+        category: 'commercial',
+        categoryLabel: 'Commercial',
+        title: 'Younus Hosiery & Kokapet Branch',
+        location: 'Hyderabad',
+        summary: 'Commercial showroom and branch retail lighting designed for crisp product presentation and customer flow.',
+        highlight: 'Showroom & Retail',
+        accentGlow: 'rgba(56,189,248,0.17)',
+        scope: 'Retail and commercial branch lighting layouts optimizing merchandise visibility and brand clarity.',
+        layers: 'High-CRI display accenting, uniform aisle illumination, and welcoming storefront presence.',
+        fixtures: 'Adjustable track spotlights (CRI 90+), recessed commercial downlights, and linear shelf lights.',
+        outcome: 'Enhanced product appeal and inviting retail brightness with low maintenance overhead.'
+      },
+
+      // LANDSCAPE (4)
+      {
+        id: 'laila-landscape',
+        category: 'landscape',
+        categoryLabel: 'Landscape',
+        title: 'Laila Landscape',
+        location: 'Hyderabad',
+        summary: 'Dedicated exterior landscape illumination featuring pathway wash, sculptural tree uplighting, and warm garden depth.',
+        highlight: 'IP67 • Tree & Path Wash',
+        accentGlow: 'rgba(16,185,129,0.22)',
+        scope: 'Comprehensive exterior landscape lighting design for gardens, pathways, and mature foliage.',
+        layers: 'Low-glare bollard path wash, narrow-beam tree canopy uplighting, and subtle boundary grazing.',
+        fixtures: 'IP67 inground uplights, shielded architectural bollards, and spike spotlights.',
+        outcome: 'Magical nighttime garden depth while preserving dark-sky visual comfort.'
+      },
+      {
+        id: 'sukhi-project-2-outdoor',
+        category: 'landscape',
+        categoryLabel: 'Landscape',
+        title: 'Sukhi Project-2 Outdoor',
+        location: 'Hyderabad',
+        summary: 'Site-wide outdoor architectural and perimeter lighting ensuring safety, wayfinding, and cohesive nocturnal aesthetics.',
+        highlight: 'Site-Wide Outdoor',
+        accentGlow: 'rgba(16,185,129,0.20)',
+        scope: 'Master outdoor and perimeter lighting layout for Sukhi Project-2 residential development.',
+        layers: 'Perimeter security wash, plaza accent lighting, and architectural landscape highlights.',
+        fixtures: 'Weatherproof IP66 pole luminaires, architectural bollards, and facade/landscape grazers.',
+        outcome: 'Safe, inviting outdoor community spaces with unified 3000K warm-white warmth.'
+      },
+      {
+        id: 'tripura-meenakshi',
+        category: 'landscape',
+        categoryLabel: 'Landscape',
+        title: 'Tripura Meenakshi Driveway',
+        location: 'Hyderabad',
+        summary: 'Main driveway inground uplighting layout with heavy-duty IP67 optics for dramatic arrival framing.',
+        highlight: 'Inground IP67 Optics',
+        accentGlow: 'rgba(16,185,129,0.24)',
+        scope: 'Dedicated main driveway inground uplighting layout for grand vehicular arrival.',
+        layers: 'Rhythmic inground uplighting along avenue trees and architectural boundary walls.',
+        fixtures: 'Drive-over rated IP67 inground uplights with anti-glare honeycomb louvers.',
+        outcome: 'Memorable, glare-free nocturnal arrival experience with rugged outdoor durability.'
+      },
+      {
+        id: 'hyderabad-2d-green',
+        category: 'landscape',
+        categoryLabel: 'Landscape',
+        title: 'Hyderabad 2D Green',
+        location: 'Hyderabad',
+        summary: 'Green-space and exterior architectural lighting harmonizing natural vegetation with modern hardscape.',
+        highlight: 'Green-Space Lighting',
+        accentGlow: 'rgba(16,185,129,0.18)',
+        scope: 'Outdoor green-space and architectural hardscape illumination in Hyderabad.',
+        layers: 'Soft foliage grazing, seating-zone ambient glow, and concealed step lighting.',
+        fixtures: 'IP67 step lights, spike accents, and shielded warm-white landscape luminaires.',
+        outcome: 'Inviting after-hours outdoor green space with minimal ecological light trespass.'
+      }
+    ];
+
+    const portfolioGrid = document.getElementById('portfolioGrid');
+    const filterButtons = document.querySelectorAll('.portfolio-filter');
+    const additionalResidentialStrip = document.getElementById('additionalResidentialStrip');
+
+    function updateFilterCounts() {
+      const counts = {
+        all: portfolioProjects.length,
+        residential: portfolioProjects.filter(p => p.category === 'residential').length,
+        clubhouses: portfolioProjects.filter(p => p.category === 'clubhouses').length,
+        hospitality: portfolioProjects.filter(p => p.category === 'hospitality').length,
+        commercial: portfolioProjects.filter(p => p.category === 'commercial').length,
+        landscape: portfolioProjects.filter(p => p.category === 'landscape').length
+      };
+      document.querySelectorAll('.filter-count').forEach(badge => {
+        const key = badge.dataset.count;
+        if (counts[key] !== undefined) badge.textContent = counts[key];
+      });
+    }
+
+    function renderPortfolio(filter = 'all') {
+      const items = filter === 'all'
+        ? portfolioProjects
+        : portfolioProjects.filter(p => p.category === filter);
+
+      portfolioGrid.innerHTML = items.map(project => `
+        <article class="portfolio-card group cursor-pointer" data-category="${project.category}" onclick="openProjectModal('${project.id}')">
+          <div class="relative h-72 rounded-2xl overflow-hidden border border-hairline group-hover:border-brass/60 bg-graphite transition-all">
+            <div class="absolute inset-0 group-hover:scale-105 transition-transform duration-700" style="background: radial-gradient(circle at 75% 20%, ${project.accentGlow}, transparent 58%);"></div>
+            <div class="absolute inset-0 architectural-grid opacity-30 pointer-events-none"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 z-10">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="inline-block px-2.5 py-0.5 rounded text-[10px] font-mono uppercase bg-brass/15 text-brass border border-brass/30">${project.categoryLabel}</span>
+                <span class="text-[10px] font-mono text-slate-400">${project.location}</span>
+              </div>
+              <h3 class="text-xl font-serif text-white group-hover:text-brass transition-colors">${project.title}</h3>
+              <p class="text-xs text-slate-300 mt-1.5 line-clamp-2 leading-relaxed">${project.summary}</p>
+              <div class="flex items-center justify-between mt-4 pt-3 border-t border-hairline/80 text-[11px] font-mono text-slate-400">
+                <span>${project.highlight}</span>
+                <span class="text-brass">View Specs &rarr;</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      // Show Additional Residential Directory on "All" and "Residential" views
+      if (filter === 'all' || filter === 'residential') {
+        additionalResidentialStrip.classList.remove('hidden');
+      } else {
+        additionalResidentialStrip.classList.add('hidden');
+      }
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('active', 'bg-brass', 'text-obsidian', 'font-semibold');
+          b.classList.add('text-slate-400', 'font-medium');
+          const countEl = b.querySelector('.filter-count');
+          if (countEl) {
+            countEl.classList.remove('bg-obsidian/15');
+            countEl.classList.add('bg-obsidian/50');
+          }
+        });
+        btn.classList.add('active', 'bg-brass', 'text-obsidian', 'font-semibold');
+        btn.classList.remove('text-slate-400', 'font-medium');
+        const activeCountEl = btn.querySelector('.filter-count');
+        if (activeCountEl) {
+          activeCountEl.classList.remove('bg-obsidian/50');
+          activeCountEl.classList.add('bg-obsidian/15');
+        }
+
+        renderPortfolio(btn.dataset.filter);
+      });
+    });
+
+    updateFilterCounts();
+    renderPortfolio('all');
+
+    // 4. Portfolio Case Study Modal
+    const projectModal = document.getElementById('projectModal');
+    const modalContent = document.getElementById('modalContent');
+
+    function openProjectModal(projectId) {
+      const data = portfolioProjects.find(p => p.id === projectId);
+      if (!data) return;
+      modalContent.innerHTML = `
+        <div class="space-y-6">
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-brass">${data.categoryLabel} &bull; ${data.location}</span>
+            <h3 class="text-2xl sm:text-3xl font-serif text-white mt-1">${data.title}</h3>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">${data.summary}</p>
+          <div class="border-t border-hairline pt-5">
+            <h4 class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-3">Project Specification Breakdown</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-obsidian border border-hairline">
+                <div class="text-[10px] font-mono uppercase tracking-wider text-brass">Architectural Scope</div>
+                <div class="text-xs text-slate-200 mt-1.5 leading-relaxed">${data.scope}</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-obsidian border border-hairline">
+                <div class="text-[10px] font-mono uppercase tracking-wider text-brass">Lighting Layers</div>
+                <div class="text-xs text-slate-200 mt-1.5 leading-relaxed">${data.layers}</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-obsidian border border-hairline">
+                <div class="text-[10px] font-mono uppercase tracking-wider text-brass">Key Luminaires / Fixtures</div>
+                <div class="text-xs text-slate-200 mt-1.5 leading-relaxed">${data.fixtures}</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-obsidian border border-hairline">
+                <div class="text-[10px] font-mono uppercase tracking-wider text-brass">Verifiable Outcome</div>
+                <div class="text-xs text-slate-200 mt-1.5 leading-relaxed">${data.outcome}</div>
+              </div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-hairline flex items-center justify-between">
+            <span class="text-xs font-mono text-slate-500">The Light Studio &bull; Jubilee Hills</span>
+            <button type="button" onclick="closeProjectModal()" class="px-5 py-2 rounded-full bg-brass text-obsidian text-xs font-bold uppercase tracking-wider hover:opacity-90">Close</button>
+          </div>
+        </div>
+      `;
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+    }
+
+    projectModal.addEventListener('click', (e) => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+
+    // 5. Booking Form & Toast Notification
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 5000);
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      showToast(`Thank you, ${name}! Your Jubilee Hills Experience Center visit / consultation request has been received.`);
+      e.target.reset();
+    }
+
+    function sendBookingViaWhatsApp() {
+      const name = document.getElementById('clientName').value.trim() || 'Client';
+      const phone = document.getElementById('clientPhone').value.trim() || 'Not provided';
+      const type = document.getElementById('projectType').value;
+      const stage = document.getElementById('constructionStage').value;
+      const notes = document.getElementById('visitNotes').value.trim() || 'Interested in visiting the Jubilee Hills Experience Center.';
+
+      const text = encodeURIComponent(
+        `Hello The Light Studio,\n\n` +
+        `Name: ${name}\n` +
+        `Phone: ${phone}\n` +
+        `Project Type: ${type}\n` +
+        `Stage: ${stage}\n` +
+        `Notes: ${notes}`
+      );
+      window.open(`https://wa.me/919030065650?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+  </script>
+</body>
+</html>
